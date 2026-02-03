@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding" defaultCharsetForPropertiesFiles="UTF-8">
+    <file url="file://$PROJECT_DIR$/src/Bagul.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/Hello.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/Solnce.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/Vozrast.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/smz1_v8.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/smz2_v8.kt" charset="windows-1251" />
+    <file url="file://$PROJECT_DIR$/src/smz3_v8.kt" charset="windows-1251" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>
